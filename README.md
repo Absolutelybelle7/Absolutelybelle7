@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm BelleCreatives</h1>
+<h1 align="center">Hi 👋, I'm Christabelle</h1>
 <h3 align="center">A passionate frontend developer from Ghana</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=absolutelybelle7&label=Profile%20views&color=0e75b6&style=flat" alt="absolutelybelle7" /> </p>
