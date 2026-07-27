@@ -13,7 +13,7 @@
 
 - 🤝 I’m looking for help with [Mass Love Foundation](mass-love-foundation.vercel.app)
 
-- 👨‍💻 All of my projects are available at [https://my-portfolio-one-origin-21.vercel.app/](https://my-portfolio-one-origin-21.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://my-portfolio-one-origin-21.vercel.app/](https://studio-belle-portfolio.vercel.app/)
 
 - 💬 Ask me about **react**
 
